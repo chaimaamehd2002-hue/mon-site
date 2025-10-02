@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header avec logo et menu</title>
+  <link rel="stylesheet" href="style.css"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+   
+.history-mission {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.history, .mission {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f9f9f9;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.history h2, .mission h2 {
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.history p, .mission p {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #444;
+}
+
+
+.values-commitments {
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.value-block {
+  background-color: #f5f5f5;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.value-block:hover {
+  transform: translateY(-5px);
+}
+
+.value-block h2 {
+  color: #1a1a1a;
+  margin-bottom: 15px;
+  font-size: 1.3em;
+}
+
+.value-block p {
+  color: #444;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.value-block ul {
+  padding-left: 20px;
+  list-style-type: none;
+}
+
+.value-block ul li::before {
+  content: "✔️ ";
+  margin-right: 5px;
+}
+
+.highlight {
+  background-color: #eaf9ff;
+  border-left: 5px solid #00aced;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images-removebg-preview.png" class="mom">
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="Accueil.html">Accueil</a></li>
+      <li><a href="quisommes-nous.HTML">Qui sommes-nous</a></li>
+      <li><a href="nos-services.html">Nos services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="history-mission">
+    <div class="history">
+      <h2>Notre Histoire</h2>
+      <p>
+        Fondée en 2010, notre entreprise d’électricité a vu le jour avec une volonté claire : offrir un service fiable, sécurisé et de qualité dans le domaine de l’électricité générale.
+        Au fil des années, nous avons su nous adapter aux évolutions technologiques et aux besoins de nos clients pour devenir un acteur reconnu dans notre région.
+      </p>
+    </div>
+  
+    <div class="mission">
+      <h2>Notre Mission</h2>
+      <p>
+        Notre mission est de garantir à nos clients des installations électriques performantes, durables et conformes aux normes les plus strictes.
+        Nous nous engageons à intervenir rapidement, à conseiller nos clients avec transparence, et à offrir des solutions adaptées à chaque projet, qu’il soit résidentiel, commercial ou industriel.
+      </p>
+    </div>
+  </section>
+  
+
+<section class="values-commitments">
+    <div class="value-block">
+      <h2>Nos Valeurs</h2>
+      <p>
+        🔧 Professionnalisme<br>
+        🤝 Respect des engagements<br>
+        💡 Innovation et efficacité<br>
+        👷 Proximité avec nos clients
+      </p>
+    </div>
+  
+    <div class="value-block">
+      <h2>Qualité & Sécurité</h2>
+      <p>
+        La sécurité est au cœur de notre métier. Toutes nos interventions respectent les normes en vigueur (NF C 15-100) pour garantir des installations fiables et durables.
+        <br><br>
+        Nos techniciens sont formés régulièrement pour appliquer les meilleures pratiques en matière de qualité et de sécurité.
+      </p>
+    </div>
+  
+    <div class="value-block">
+      <h2>Équipe & Expertise</h2>
+      <p>
+        Notre équipe est composée d’électriciens qualifiés, passionnés par leur métier, avec plusieurs années d’expérience dans des projets résidentiels, industriels et tertiaires.
+        <br><br>
+        Nous privilégions la réactivité, l’écoute et le conseil technique sur mesure.
+      </p>
+    </div>
+  
+    <div class="value-block highlight">
+      <h2>Pourquoi nous choisir ?</h2>
+      <ul>
+        <li>✅ Interventions rapides et soignées</li>
+        <li>✅ Respect des délais et des normes</li>
+        <li>✅ Devis gratuit et conseils personnalisés</li>
+        <li>✅ Service après-vente réactif</li>
+      </ul>
+    </div>
+  </section>
+  
+<footer class="site-footer">
+    <div class="footer-container">
+  
+      <div class="footer-col">
+        <h3>Coordonnées</h3>
+        <p>📍 26 Rue blok, 75000 Berrechid</p>
+        <p>📞 0622334499</p>
+        <p>✉️ contact@monsite.mr</p>
+      </div>
+  
+   
+      <div class="footer-col">
+        <h3>Horaires</h3>
+        <p>Lundi - Vendredi : 08h00 - 18h00</p>
+        <p>Samedi : 09h00 - 13h00</p>
+        <p>Dimanche : Fermé</p>
+      </div>
+  
+    
+      <div class="footer-col">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+  
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MonEntreprise. Tous droits réservés.</p>
+    </div>
+  </footer>
