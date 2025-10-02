@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Header avec logo et menu</title>
+  <link rel="stylesheet" href="style.css"> 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="images-removebg-preview.png" class="mom">
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="Accueil.html">Accueil</a></li>
+      <li><a href="quisommes-nous.HTML">Qui sommes-nous</a></li>
+      <li><a href="nos-services.html">Nos services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<style>
+  h3 :hover{
+    color: yellow;
+
+  }
+  .cards-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+  
+  .card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 250px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+  }
+  
+  .card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+  .about-text h3 :hover{
+    color: yellow;
+  }
+  
+  .card h3 {
+    font-size: 1.2em;
+    margin: 15px 0 10px;
+    color: #1a1a1a;
+  }
+  
+  .card p {
+    font-size: 0.95em;
+    color: #444;
+    padding: 0 15px 15px;
+  }
+  
+  .card a {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    background-color: #1a1a1a;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9em;
+    transition: background-color 0.3s;
+  }
+  
+  .card a:hover {
+    background-color: #00aced;
+  }
+</style>
+
+<div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="ing1.webp"  alt="..." style="height: 500px;width: 1370px;">
+      </div>
+      <div class="carousel-item active">
+        <img src="ing2.webp"  alt="..." style="height: 500px;width: 1370px;">
+      </div>
+      <div class="carousel-item">
+        <img src="ing3.webp"  alt="..." style="height: 500px;width: 1370px;">
+      </div>
+      <div class="carousel-item active">
+        <img src="ing4.webp"  alt="..." style="height: 500px;width: 1370px;">
+      </div>
+      <div class="carousel-item">
+        <img src="ing5.webp"  alt="..." style="height: 500px;width: 1370px;">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+<div>
+    <section class="about">
+        <div class="about-image">
+          <img src="ing1.webp" alt="Photo de l'entreprise" style="height: 400px;">
+        </div>
+        <div class="about-text">
+          <h3><center> À propos de notre société</center></h3>
+         <p>
+            Fondée par des professionnels passionnés, notre entreprise est spécialisée dans les travaux d'électricité générale pour les particuliers, les professionnels et les collectivités.<br><br>
+
+  Nous intervenons dans l’installation, la rénovation, la mise aux normes et le dépannage électrique, en garantissant un travail soigné, sécurisé et conforme aux normes en vigueur.<br><br>
+
+  Grâce à notre expertise et notre réactivité, nous accompagnons nos clients dans tous leurs projets, qu’il s’agisse d’une maison, d’un local commercial ou d’un bâtiment industriel.<br><br>
+  <button class="btn btn-warning"> <a href="quisommes-nous.HTML">Lire la suite </a></button>
+</p>
+        </div>
+      </section>
+      <div>
+        <h3 class="container"><center> Nos services <hr></center></h3>
+        <section class="cards-section">
+            <div class="card">
+              <img src="ing6.webp" alt="Image 1" style="height: 300px;">
+              
+            </div>
+          
+            <div class="card">
+              <img src="ing7.webp" alt="Image 2" style="height: 300px;">
+             
+            </div>
+          
+            <div class="card">
+              <img src="ing8.webp" alt="Image 3" style="height: 300px;">
+             
+            </div>
+          
+            <div class="card">
+              <img src="ing9.webp" alt="Image 4" style="height: 300px;">
+              
+            </div>
+          
+            
+          </section>
+          
+      </div>
+      
+</div>
+<footer class="site-footer">
+    <div class="footer-container">
+  
+      
+      <div class="footer-col">
+        <h3>Coordonnées</h3>
+        <p>📍 26 Rue blok, 75000 Berrechid</p>
+        <p>📞 0622334499</p>
+        <p>✉️ contact@monsite.mr</p>
+      </div>
+  
+
+      <div class="footer-col">
+        <h3>Horaires</h3>
+        <p>Lundi - Vendredi : 08h00 - 18h00</p>
+        <p>Samedi : 09h00 - 13h00</p>
+        <p>Dimanche : Fermé</p>
+      </div>
+  
+ 
+      <div class="footer-col">
+        <h3>Suivez-nous</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+  
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 MonEntreprise. Tous droits réservés.</p>
+    </div>
+  </footer>
+ 
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  
+</body>
+</html>
